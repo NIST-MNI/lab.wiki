@@ -4,9 +4,9 @@
 * [Coding](./Coding)
 * [Computing and Storage](./Computing-and-Storage)
 * [Lab Management](./Lab-Management)
-* [Lab Orientation
-* Mental Health
-* Open Science
-* Paper writing
-* Processing Pipelines
+* [Lab Orientation](./Lab-Orientation)
+* [Mental Health](./Mental-Health)
+* [Open Science](./Open-Science)
+* [Paper writing](./Paper-writing)
+* [Processing Pipelines](./Processing-Pipelines)
 
