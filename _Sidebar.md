@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/NIST-MNI/lab/wiki)
 
 Applying for graduate work
 
