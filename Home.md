@@ -4,4 +4,4 @@ In the NIST lab we develop computer vision image processing algorithms for analy
 For more information about lab, follow the links on this wiki (start with the menu on the right), visit the [lab website](http://nist.mni.mcgill.ca/) or check out the lab [GitHub](https://github.com/NIST-MNI/). 
 
 ### Acknowledgements
-This wiki is greatly inspired by the [Aly Lab wiki](https://osf.io/mdh87/wiki/home/) of Professor Mariam Aly of the Zuckerman Institute at Columbia University.  While Prof Aly gave me permission to take inspiration, any mistake here are mine.
+This wiki is greatly inspired by the [Aly Lab wiki](https://osf.io/mdh87/wiki/home/) of Professor Mariam Aly of the Zuckerman Institute at Columbia University.  While Prof Aly gave me permission to take inspiration, any misteaks here are mine.
