@@ -14,4 +14,6 @@ Additional links:
 * [McGill's Faculty of Medicine Faculty code of conduct](https://www.mcgill.ca/medhealthsci/about/our-vision-mission-values/code-conduct)
 * [McGill's statement on academic integrity](https://www.mcgill.ca/students/srr/academicrights/integrity)
 * [McGill's statement on research ethics](https://www.mcgill.ca/students/srr/academicrights/integrity/ethics)
+* [McGill's guideline for social media](https://www.mcgill.ca/newsroom/socialmedia/social-media-guidelines)
+* [The Neuro](https://www.mcgill.ca/neuro/)'s (guide to use of social media)[https://www.mcgill.ca/neuro/files/neuro/the_neuros_social_media_policy_april2020-oct27.pdf]
 
