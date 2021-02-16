@@ -7,6 +7,7 @@
 * [Lab Orientation](./Lab-Orientation)
 * [Mental Health](./Mental-Health)
 * [Open Science](./Open-Science)
+* [News](./News)
 * [Paper writing](./Paper-writing)
 * [Processing Pipelines](./Processing-Pipelines)
 
