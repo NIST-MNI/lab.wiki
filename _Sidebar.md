@@ -2,7 +2,6 @@
 * [Applying for graduate work](./Applying-to-lab)
 * [Code of conduct & Values](./Code-of-conduct)
 * [Computing and Storage](./Computing-and-Storage)
-* [Lab Management](./Lab-Management)
 * [Lab Orientation](./Lab-Orientation)
 * [Mental Health](./Mental-Health)
 * [Open Science](./Open-Science)
