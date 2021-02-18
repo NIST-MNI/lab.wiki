@@ -1,5 +1,4 @@
 # How to find us
-(under construction)
 
 ### Dr. Collins' office
 Is located in WB313 in the Montreal Neurological Institute (3801 University St). To get to the office, 
