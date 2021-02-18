@@ -3,7 +3,6 @@
 * [Code of conduct & Values](./Code-of-conduct)
 * [Computing and Storage](./Computing-and-Storage)
 * [Lab Orientation](./Lab-Orientation)
-* [Mental Health](./Mental-Health)
 * [Open Science](./Open-Science)
 * [News](./News)
 * [Processing Pipelines](./Processing-Pipelines)
