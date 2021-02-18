@@ -10,12 +10,12 @@ As you exit the elevators, take the double light coloured wood door that are at 
 The office is WB313 - the 5th door at the end of the short corridor.
 
 ### Mail address
-D. Louis Collins, PhD		
-McConnell Brain Imaging Center
-Montreal Neurological Institute
-McGill University
+D. Louis Collins, PhD  
+McConnell Brain Imaging Center  
+Montreal Neurological Institute  
+McGill University  
 3801 University St., WB0313  
 Montreal, Quebec, CANADA    H3A 2B4
-	
-louis.collins@mcgill.ca		
+
+louis.collins@mcgill.ca  
 1 (514) 398-4227
