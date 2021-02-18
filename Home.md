@@ -1,5 +1,7 @@
-# Welcome to the NIST lab wiki! (under construction)
+# Welcome to the NIST lab public wiki! (under construction)
 In the NIST lab we develop computer vision image processing algorithms for analysis of medical images that are focused on registration and segmentation. We work on image guided neurosurgery and analysis of brain images for disease diagnosis and prognosis for diseases such as multiple sclerosis, epilepsy, schizophrenia and degenerative diseases such as Alzheimer’s dementia.
+
+In this wiki, we've organized information we feel might be useful to others in the field.
 
 For more information about lab, follow the links on this wiki (start with the menu on the right), visit the [lab website](http://nist.mni.mcgill.ca/) or check out the lab [GitHub](https://github.com/NIST-MNI/). 
 
