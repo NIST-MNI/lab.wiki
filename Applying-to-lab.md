@@ -1,6 +1,6 @@
 # Applying for graduate work
 
-Thank you for your interest in my laboratory and my research.  Unfortunately, I am not taking on any new graduate students, post-docs or fellows at this time as I have just taken on 6 new people in September 2020. I probably won’t be taking on new students in 2021 either mostly because I simply don't have enough time to properly supervise additional trainees. 
+Thank you for your interest in my laboratory and my research.  Unfortunately, I am not taking on any new graduate students, post-docs or fellows at this time as I have just taken on 6 new people in September 2020. **I probably won’t be taking on new students in 2021 either mostly because I simply don't have enough time to properly supervise additional trainees.** 
 
 However, please do not despair - I offer some suggestions below.
 
