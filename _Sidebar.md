@@ -3,6 +3,5 @@
 * [Code of conduct & Values](./Code-of-conduct)
 * [How to find us](./Lab-Orientation)
 * [Open Science](./Open-Science)
-* [News](./News)
 * [Processing Pipelines](./Processing-Pipelines)
 
