@@ -23,7 +23,7 @@ Many more good suggestions can be found at
 * https://osf.io/mdh87/wiki/Applying%20to%20PhD%20Programs/
 * https://www.prepscholar.com/gre/blog/how-to-get-into-grad-school/
 * http://www.cags.ca/documents/publications/best_practices/Graduate_Studies_A_Practical_Guide_FINAL_15OCT12.Eng.pdf
-* I have very similar views as [Dr. Brad Voytek's Lab Philosophy](https://voyteklab.com/philosophy).  
+* I have very similar views on science and mentorship as [Dr. Brad Voytek's Lab Philosophy](https://voyteklab.com/philosophy).  
 
 
 
