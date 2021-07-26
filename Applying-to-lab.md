@@ -24,6 +24,7 @@ Many more good suggestions can be found at
 * https://www.prepscholar.com/gre/blog/how-to-get-into-grad-school/
 * http://www.cags.ca/documents/publications/best_practices/Graduate_Studies_A_Practical_Guide_FINAL_15OCT12.Eng.pdf
 * I have very similar views on science and mentorship as [Dr. Brad Voytek's Lab Philosophy](https://voyteklab.com/philosophy).  
+* Prof Wei Ji Ma has a great document on [lab culture and expectations](https://docs.google.com/document/d/1f6foaCkHiCkPKjO0gdKkkdm2dn1EKn5xRKZv-Ut5Dg4/edit#). 
 
 
 
